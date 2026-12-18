@@ -1,0 +1,2016 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Begari Raju — Data &amp; ML Engineer</title>
+  <meta name="description" content="Portfolio of Begari Raju — Data Engineer, Data Analyst, and Machine Learning Engineer based in Hyderabad, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#fff; --bg-alt:#f5f5f7; --text:#111; --muted:#5e5e63; --subtle:#86868b; --line:#e5e5e7; --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace; --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    html { font-family:var(--sans); color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased; }
+    body { line-height:1.55; }
+    a { color:inherit; text-decoration:none; }
+    .container { width:100%; max-width:1080px; margin:0 auto; padding:0 24px; }
+    .mono { font-family:var(--mono); font-variant-numeric:tabular-nums; }
+    header { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; height:58px; }
+    .brand { font-size:15px; font-weight:700; letter-spacing:-.02em; }
+    nav { display:flex; gap:24px; }
+    nav a { position:relative; font-size:13px; font-weight:500; color:var(--muted); padding:4px 0; transition:color .15s; }
+    nav a:hover, nav a.active { color:var(--text); }
+    nav a.active::after { content:""; position:absolute; left:0; right:0; bottom:-2px; height:1.5px; background:var(--text); }
+    .btn-row { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; border-radius:9999px; padding:10px 22px; font-size:13px; font-weight:500; cursor:pointer; transition:.15s; font-family:var(--sans); }
+    .btn-primary { background:#111; color:#fff; border:1px solid #111; }
+    .btn-primary:hover { opacity:.85; }
+    .btn-outline { background:transparent; color:var(--text); border:1px solid #c7c7cc; }
+    .btn-outline:hover { border-color:var(--text); }
+    .text-link { font-size:13px; font-weight:500; color:var(--text); border-bottom:1px solid var(--text); padding-bottom:1px; }
+    .text-link:hover { opacity:.65; }
+    .linkedin-btn { display:inline-flex; align-items:center; gap:8px; padding:9px 18px; border-radius:9999px; font-size:13px; font-weight:500; color:var(--text); border:1px solid #c7c7cc; background:transparent; transition:border-color .15s; }
+    .linkedin-btn:hover { border-color:var(--text); }
+    .linkedin-btn svg { width:15px; height:15px; fill:currentColor; flex-shrink:0; }
+    .hero { background:var(--bg); padding:84px 0 76px; }
+    .hero-inner { max-width:680px; }
+    .eyebrow { font-size:12px; font-weight:500; letter-spacing:.04em; text-transform:uppercase; color:var(--subtle); margin-bottom:14px; }
+    h1 { font-size:clamp(36px,6vw,56px); font-weight:700; letter-spacing:-.035em; line-height:1.06; }
+    .hero-sub { margin-top:14px; font-size:clamp(18px,2.5vw,22px); font-weight:500; letter-spacing:-.015em; color:var(--muted); }
+    .hero-bio { margin-top:18px; font-size:15px; color:var(--muted); max-width:560px; }
+    .hero .btn-row { margin-top:30px; }
+    .band { padding:76px 0; }
+    .band-alt { background:var(--bg-alt); }
+    .section-head { margin-bottom:44px; }
+    .section-title { font-size:clamp(24px,3vw,30px); font-weight:700; letter-spacing:-.025em; }
+    .section-desc { margin-top:6px; font-size:14px; color:var(--muted); }
+    .flagship { display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center; }
+    .flagship.reverse .flagship-copy { order:2; }
+    .flagship.reverse .flagship-visual { order:1; }
+    .flagship-title { font-size:clamp(22px,3vw,28px); font-weight:700; letter-spacing:-.025em; line-height:1.18; }
+    .flagship-lead { margin-top:12px; font-size:15px; color:var(--muted); }
+    .stack-line { margin-top:14px; font-size:12px; color:var(--subtle); }
+    .flagship .btn-row { margin-top:22px; }
+    .flagship-visual { padding:28px; border-radius:14px; background:var(--bg-alt); }
+    .band-alt .flagship-visual { background:var(--bg); }
+    .metric-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+    .metric-item .val { font-size:22px; font-weight:600; letter-spacing:-.02em; }
+    .metric-item .lbl { font-size:12px; color:var(--subtle); margin-top:2px; }
+    .flow-strip { margin-top:22px; padding-top:16px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+    details { margin-top:18px; }
+    summary { display:inline-block; font-size:13px; font-weight:500; color:var(--muted); cursor:pointer; list-style:none; border-bottom:1px dashed #c7c7cc; padding-bottom:1px; }
+    summary::-webkit-details-marker { display:none; }
+    summary:hover { color:var(--text); border-bottom-color:var(--text); }
+    details[open] summary { color:var(--text); margin-bottom:10px; }
+    .detail-list { font-size:13px; color:var(--muted); padding-left:16px; display:grid; gap:5px; }
+    .project-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+    .tile { background:#fff; border-radius:14px; padding:28px; display:flex; flex-direction:column; justify-content:space-between; }
+    .tile-title { font-size:18px; font-weight:600; letter-spacing:-.015em; margin-top:6px; }
+    .tile-desc { margin-top:8px; font-size:14px; color:var(--muted); }
+    .tile-foot { margin-top:20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .spec-table { border-top:1px solid var(--line); }
+    .spec-row { display:grid; grid-template-columns:240px 1fr; gap:20px; padding:18px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+    .spec-key { font-size:14px; font-weight:600; }
+    .spec-val { font-size:14px; color:var(--muted); }
+    .closing { background:#000000; color:#f5f5f7; padding:80px 0 40px; }
+    .closing .section-title { color:#fff; }
+    .closing .section-desc { color:#a1a1a6; max-width:480px; }
+    .closing .btn-row { margin-top:28px; }
+    .btn-light { background:#fff; color:#111; border:1px solid #fff; }
+    .btn-dark-outline { background:transparent; color:#f5f5f7; border:1px solid #424245; }
+    .btn-dark-outline:hover { border-color:#f5f5f7; }
+    .closing .linkedin-btn { color:#f5f5f7; border-color:#424245; }
+    .closing .linkedin-btn:hover { border-color:#f5f5f7; }
+    .footer-line { margin-top:64px; padding-top:20px; border-top:1px solid #2c2c2e; display:flex; justify-content:space-between; font-size:12px; color:#86868b; flex-wrap:wrap; gap:12px; }
+    @media (max-width:780px) {
+      .hero { padding:56px 0 52px; }
+      .band { padding:52px 0; }
+      .flagship { grid-template-columns:1fr; gap:28px; }
+      .flagship.reverse .flagship-copy, .flagship.reverse .flagship-visual { order:initial; }
+      .project-grid, .spec-row { grid-template-columns:1fr; }
+      .spec-row { gap:6px; }
+      nav { gap:16px; }
+    }
+    @media print {
+      header, .btn-row, details summary { display:none !important; }
+      body, .band, .hero, .closing { background:#000000 !important; color:#000 !important; padding:18px 0 !important; }
+      .closing .section-title, .closing .linkedin-btn { color:#000 !important; }
+      .flagship-visual, .tile { background:#f5f5f7 !important; break-inside:avoid; }
+      details { display:block !important; }
+    }
+
+    .extra-batch[hidden] { display:none; }
+    .expand-wrap { text-align:center; padding:12px 0 64px; background:var(--bg); }
+    .expand-btn { display:inline-flex; align-items:center; gap:8px; padding:11px 24px; border-radius:9999px; font-size:13px; font-weight:500; font-family:var(--sans); color:var(--text); background:var(--bg); border:1px solid #c7c7cc; cursor:pointer; transition:border-color .15s, background .15s; }
+    .expand-btn:hover { border-color:var(--text); background:var(--bg-alt); }
+    .expand-btn svg { width:16px; height:16px; transition:transform .2s ease; }
+    .expand-btn.is-open svg { transform:rotate(180deg); }
+
+    .skills-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .skill-tile { background:var(--bg-alt); border-radius:14px; padding:24px; display:flex; flex-direction:column; gap:14px; }
+    .skill-tile.wide { grid-column:1 / -1; }
+    .skill-head { display:flex; align-items:baseline; justify-content:space-between; gap:12px; }
+    .skill-title { font-size:15px; font-weight:600; letter-spacing:-.01em; color:var(--text); }
+    .skill-idx { font-size:11px; color:var(--subtle); letter-spacing:.04em; }
+    .chip-wrap { display:flex; flex-wrap:wrap; gap:8px; }
+    .chip { background:#ffffff; color:var(--text); font-size:12px; font-weight:500; padding:6px 12px; border-radius:8px; line-height:1.2; box-shadow:0 1px 2px rgba(0,0,0,0.03); }
+    .edu-grid { display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:16px; }
+    .edu-tile { background:#ffffff; border-radius:14px; padding:24px; display:flex; flex-direction:column; justify-content:space-between; gap:10px; }
+    .edu-role { font-size:15px; font-weight:600; letter-spacing:-.01em; color:var(--text); line-height:1.3; }
+    .edu-org { font-size:13px; color:var(--muted); }
+    .edu-meta { font-size:12px; color:var(--subtle); }
+    @media (max-width:780px) {
+      .skills-grid, .edu-grid { grid-template-columns:1fr; }
+      .skill-tile.wide { grid-column:auto; }
+    }
+
+    .hero {
+      position: relative;
+      background-color: #ffffff;
+      background-image:
+        radial-gradient(circle at 80% 15%, rgba(0, 0, 0, 0.045), transparent 45%),
+        radial-gradient(rgba(17, 17, 17, 0.09) 1px, transparent 1px);
+      background-size: 100% 100%, 22px 22px;
+      padding: 64px 0 68px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 9999px;
+      background: #f5f5f7;
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 9999px;
+      background: #16a34a;
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
+      flex-shrink: 0;
+    }
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 60px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.03;
+      color: var(--text);
+    }
+    .hero-sub {
+      margin-top: 12px;
+      font-size: clamp(17px, 2.4vw, 21px);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+    .hero-bio {
+      margin-top: 14px;
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 520px;
+    }
+    .hero-actions {
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .hero-secondary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hero-secondary .btn,
+    .hero-secondary .linkedin-btn {
+      padding: 8px 15px;
+      font-size: 12.5px;
+      background: #ffffff;
+    }
+    .hero-card {
+      background: #111111;
+      color: #f5f5f7;
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.28);
+    }
+    .hero-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #a1a1a6;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #2c2c2e;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px 16px;
+      padding: 22px 0;
+    }
+    .hero-stat .num {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    .hero-stat .cap {
+      font-size: 11.5px;
+      color: #a1a1a6;
+      margin-top: 4px;
+    }
+    .hero-card-foot {
+      padding-top: 14px;
+      border-top: 1px solid #2c2c2e;
+      font-size: 11.5px;
+      color: #d1d1d6;
+      line-height: 1.5;
+    }
+    @media (max-width: 780px) {
+      .hero {
+        padding: 40px 0 44px;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .hero-actions .btn-primary {
+        width: 100%;
+      }
+      .hero-secondary {
+        width: 100%;
+      }
+      .hero-secondary .btn,
+      .hero-secondary .linkedin-btn {
+        flex: 1 1 auto;
+      }
+    }
+
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f3f3ef;
+      --text: #1c1917;
+      --muted: #57534e;
+      --subtle: #78716c;
+      --line: #e4e4de;
+      --accent: #14532d;
+      --accent-hover: #166534;
+      --accent-soft: #ecfdf5;
+      --accent-border: #bbf7d0;
+      --pill-bg: #14532d;
+      --pill-text: #ffffff;
+    }
+
+    /* Single-row header with emerald scrolling pill */
+    header {
+      background: rgba(255, 255, 255, 0.94);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 10px;
+      flex-wrap: nowrap;
+    }
+    .brand {
+      color: var(--text);
+      font-weight: 700;
+      font-size: 15px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: #f3f3ef;
+      padding: 3px;
+      border-radius: 9999px;
+      border: 1px solid var(--line);
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    nav::-webkit-scrollbar { display: none; }
+    nav a {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 9999px;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    nav a:hover {
+      color: var(--accent);
+      background: #e7e7e0;
+    }
+    nav a.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    nav a.active::after {
+      display: none !important;
+    }
+
+    /* Hero: restored green ambient wash + soft architectural diagonal lines */
+    .hero {
+      background-color: #fafaf8;
+      background-image:
+        radial-gradient(ellipse 65% 55% at 88% 12%, rgba(20, 83, 45, 0.11), transparent 70%),
+        radial-gradient(ellipse 50% 45% at 8% 92%, rgba(22, 101, 52, 0.06), transparent 65%),
+        repeating-linear-gradient(
+          -45deg,
+          transparent,
+          transparent 34px,
+          rgba(28, 25, 23, 0.025) 34px,
+          rgba(28, 25, 23, 0.025) 35px
+        );
+      border-bottom: 1px solid var(--line);
+    }
+    .status-pill {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+    }
+    .status-dot {
+      background: #16a34a;
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
+    }
+
+    /* Primary & secondary buttons */
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      opacity: 1;
+    }
+    .btn-outline,
+    .linkedin-btn {
+      border-color: #d6d3cd;
+      color: var(--text);
+      background: #ffffff;
+    }
+    .btn-outline:hover,
+    .linkedin-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .linkedin-btn svg {
+      color: currentColor;
+    }
+
+    /* Minimal Snapshot card harmonized with Forest + Stone */
+    .hero-card {
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--accent);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 10px 26px -18px rgba(20, 83, 45, 0.22);
+    }
+    .hero-card-top {
+      color: var(--accent);
+      font-weight: 600;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+    }
+    .hero-stats {
+      gap: 12px;
+      padding: 16px 0;
+    }
+    .hero-stat {
+      background: #f3f3ef;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .hero-stat .num {
+      color: var(--accent);
+      font-size: 22px;
+    }
+    .hero-stat .cap {
+      color: var(--muted);
+      font-size: 11.5px;
+    }
+    .hero-card-foot {
+      color: var(--subtle);
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+
+    /* Section accents */
+    .eyebrow,
+    .skill-idx,
+    .flow-strip {
+      color: var(--accent);
+    }
+    .chip {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    /* Thick pure black closing band kept */
+    .closing {
+      background: #000000;
+      color: #f5f5f5;
+    }
+    .closing .section-title {
+      color: #ffffff;
+    }
+    .closing .section-desc {
+      color: #a3a3a3;
+    }
+    .closing .btn-light {
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #000000;
+      font-weight: 600;
+    }
+    .closing .btn-light:hover {
+      opacity: 0.9;
+    }
+    .closing .btn-dark-outline,
+    .closing .linkedin-btn {
+      background: transparent;
+      border-color: #333333;
+      color: #f5f5f5;
+    }
+    .closing .btn-dark-outline:hover,
+    .closing .linkedin-btn:hover {
+      border-color: #ffffff;
+      color: #ffffff;
+    }
+    .footer-line {
+      border-top-color: #262626;
+      color: #8a8a8a;
+    }
+
+    @media (max-width: 780px) {
+      .nav-inner {
+        height: 56px;
+        padding: 0;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+      }
+      .brand {
+        font-size: 14px;
+      }
+      nav a {
+        font-size: 11.5px;
+        padding: 5px 8px;
+      }
+    }
+
+    /* Clean hero background: smooth emerald glow + crisp subtle concentric arcs (no dots/stripes) */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #fafaf8 !important;
+      background-image:
+        radial-gradient(ellipse 68% 58% at 92% 8%, rgba(20, 83, 45, 0.14), transparent 68%),
+        radial-gradient(ellipse 52% 48% at 6% 96%, rgba(22, 163, 74, 0.08), transparent 65%),
+        radial-gradient(circle at 88% 12%, transparent 180px, rgba(20, 83, 45, 0.055) 181px, transparent 182px),
+        radial-gradient(circle at 88% 12%, transparent 290px, rgba(20, 83, 45, 0.045) 291px, transparent 292px),
+        radial-gradient(circle at 88% 12%, transparent 400px, rgba(20, 83, 45, 0.035) 401px, transparent 402px) !important;
+      background-size: 100% 100% !important;
+      background-repeat: no-repeat !important;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* High-visibility status pill & pulsing green dot */
+    .status-pill {
+      background: #ffffff !important;
+      border: 1px solid #bbf7d0 !important;
+      color: #14532d !important;
+      font-weight: 600;
+      box-shadow: 0 2px 8px -4px rgba(20, 83, 45, 0.18);
+    }
+    .status-dot {
+      width: 9px !important;
+      height: 9px !important;
+      border-radius: 9999px;
+      background: #16a34a !important;
+      box-shadow: 0 0 0 3.5px rgba(22, 163, 74, 0.25) !important;
+      flex-shrink: 0;
+      animation: statusPulse 2.2s ease-in-out infinite;
+    }
+    @keyframes statusPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.28);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(22, 163, 74, 0.10);
+      }
+    }
+
+    /* Final Forest + Warm Graphite/Gold Hero + Bright White Footer */
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f3f3ef;
+      --text: #0a0a0a;
+      --muted: #525252;
+      --subtle: #78716c;
+      --line: #e4e4de;
+      --accent: #14532d;
+      --accent-hover: #166534;
+      --accent-soft: #ecfdf5;
+      --accent-border: #bbf7d0;
+      --pill-bg: #14532d;
+      --pill-text: #ffffff;
+    }
+
+    /* Single-row header with restored Forest Emerald scrolling pill */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--line);
+    }
+    nav {
+      background: #f3f3ef;
+      border-color: var(--line);
+    }
+    nav a {
+      color: var(--muted);
+    }
+    nav a:hover {
+      color: var(--accent);
+      background: #e7e7e0;
+    }
+    nav a.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    nav a.active::after {
+      display: none !important;
+    }
+
+    /* Clean Hero background: crisp white + subtle warm ivory & graphite wash (zero red/pink, zero green tint) */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #ffffff !important;
+      background-image:
+        radial-gradient(ellipse 62% 55% at 88% 14%, rgba(217, 179, 130, 0.14), transparent 70%),
+        radial-gradient(ellipse 55% 48% at 10% 92%, rgba(28, 25, 23, 0.05), transparent 70%) !important;
+      background-size: 100% 100% !important;
+      background-repeat: no-repeat !important;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Crisp status pill with clearly visible pulsing green dot */
+    .status-pill {
+      background: #ffffff !important;
+      border: 1px solid #d6d3cd !important;
+      color: #14532d !important;
+      font-weight: 600;
+    }
+    .status-dot {
+      width: 9px !important;
+      height: 9px !important;
+      background: #16a34a !important;
+      box-shadow: 0 0 0 3.5px rgba(22, 163, 74, 0.25) !important;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      opacity: 1;
+    }
+    .btn-outline,
+    .linkedin-btn {
+      border-color: #d6d3cd;
+      color: #0a0a0a;
+      background: #ffffff;
+    }
+    .btn-outline:hover,
+    .linkedin-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Snapshot card */
+    .hero-card {
+      background: #ffffff;
+      color: #0a0a0a;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--accent);
+      box-shadow: 0 12px 28px -20px rgba(0, 0, 0, 0.16);
+    }
+    .hero-card-top {
+      color: var(--accent);
+      border-bottom-color: var(--line);
+    }
+    .hero-stat {
+      background: #f3f3ef;
+    }
+    .hero-stat .num {
+      color: var(--accent);
+    }
+    .hero-stat .cap {
+      color: var(--muted);
+    }
+    .hero-card-foot {
+      color: var(--subtle);
+      border-top-color: var(--line);
+    }
+
+    /* Section accents */
+    .eyebrow,
+    .skill-idx,
+    .flow-strip {
+      color: var(--accent);
+    }
+    .chip {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: #0a0a0a;
+    }
+
+    /* Bottom closing band: pure #000000 black + pure bright #FFFFFF text & button */
+    .closing {
+      background: #000000 !important;
+      color: #ffffff !important;
+    }
+    .closing .section-title {
+      color: #ffffff !important;
+    }
+    .closing .section-desc {
+      color: #a3a3a3 !important;
+    }
+    .closing .btn-light {
+      background: #ffffff !important;
+      border-color: #ffffff !important;
+      color: #000000 !important;
+      font-weight: 600;
+    }
+    .closing .btn-light:hover {
+      opacity: 0.92;
+    }
+    .closing .btn-dark-outline,
+    .closing .linkedin-btn {
+      background: transparent;
+      border-color: #525252;
+      color: #ffffff !important;
+    }
+    .closing .btn-dark-outline:hover,
+    .closing .linkedin-btn:hover {
+      border-color: #ffffff;
+      color: #ffffff !important;
+    }
+    .footer-line {
+      border-top-color: #333333;
+      color: #ffffff !important;
+    }
+
+    /* Snow white Hero with very light sky-blue tint + crisp red lines */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #ffffff !important;
+      background-image:
+        radial-gradient(ellipse 58% 52% at 88% 16%, rgba(186, 230, 253, 0.30), transparent 72%),
+        radial-gradient(ellipse 50% 44% at 10% 88%, rgba(224, 242, 254, 0.36), transparent 70%) !important;
+      background-size: 100% 100% !important;
+      background-repeat: no-repeat !important;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+    }
+    /* Posh BR monogram logo */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+    .brand-logo {
+      display: block;
+      height: 36px;
+      width: auto;
+    }
+
+    /* Snapshot removed */
+    .hero-grid {
+      grid-template-columns: 1fr !important;
+      max-width: 720px;
+    }
+
+    /* Subtle outer-area curved arcs */
+    #projects,
+    #skills,
+    #education {
+      position: relative;
+      overflow: hidden;
+      background-repeat: no-repeat, no-repeat;
+      background-size: 520px 360px, 460px 320px;
+    }
+
+    /* Projects: faint frosted ellipse arcs along outer left/right margins */
+    #projects {
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 360' fill='none'%3E%3Cellipse cx='120' cy='180' rx='220' ry='78' transform='rotate(-22 120 180)' stroke='%2314532d' stroke-opacity='0.06' stroke-width='1.2'/%3E%3Cellipse cx='135' cy='192' rx='165' ry='54' transform='rotate(-18 135 192)' stroke='%2364748b' stroke-opacity='0.055' stroke-width='1'/%3E%3Cpath d='M255 98l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%2314532d' fill-opacity='0.07'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 320' fill='none'%3E%3Cellipse cx='380' cy='160' rx='210' ry='72' transform='rotate(20 380 160)' stroke='%2364748b' stroke-opacity='0.06' stroke-width='1.2'/%3E%3Cellipse cx='365' cy='172' rx='150' ry='48' transform='rotate(16 365 172)' stroke='%2314532d' stroke-opacity='0.05' stroke-width='1'/%3E%3Cpath d='M195 195l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z' fill='%2364748b' fill-opacity='0.075'/%3E%3C/svg%3E");
+      background-position: -120px 60px, calc(100% + 100px) 62%;
+    }
+
+    /* Skills: very soft diagonal arc sweep & subtle tint outside tiles */
+    #skills {
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 360' fill='none'%3E%3Cpath d='M-20 260 C120 120, 260 220, 440 40' stroke='%2314532d' stroke-opacity='0.055' stroke-width='1.2'/%3E%3Cellipse cx='400' cy='120' rx='180' ry='64' transform='rotate(-26 400 120)' stroke='%2394a3b8' stroke-opacity='0.06' stroke-width='1.1'/%3E%3Cpath d='M300 220l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5z' fill='%2314532d' fill-opacity='0.065'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 320' fill='none'%3E%3Cellipse cx='70' cy='210' rx='195' ry='68' transform='rotate(18 70 210)' stroke='%2314532d' stroke-opacity='0.05' stroke-width='1.1'/%3E%3C/svg%3E");
+      background-position: calc(100% + 110px) -30px, -110px 100%;
+    }
+
+    /* Education: minimal opposing curve in the outer corner */
+    #education {
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 360' fill='none'%3E%3Cellipse cx='410' cy='220' rx='210' ry='74' transform='rotate(-16 410 220)' stroke='%2364748b' stroke-opacity='0.055' stroke-width='1.2'/%3E%3Cellipse cx='395' cy='230' rx='150' ry='48' transform='rotate(-12 395 230)' stroke='%2314532d' stroke-opacity='0.05' stroke-width='1'/%3E%3Cpath d='M255 110l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z' fill='%2314532d' fill-opacity='0.065'/%3E%3C/svg%3E"),
+        none;
+      background-position: calc(100% + 90px) 100%, 0 0;
+    }
+
+    /* Keep all inner cards/text boxes clean and solid above the background curves */
+    #projects > *,
+    #skills > *,
+    #education > * {
+      position: relative;
+      z-index: 1;
+    }
+    .metrics-card,
+    .project-metrics,
+    .edu-card {
+      background-color: #ffffff;
+    }
+    /* Restore warm-stone Technical Skills boxes with white micro-chips */
+    .skill-tile,
+    .skill-card {
+      background-color: #f3f3ef !important;
+      border: 1px solid #e4e4de !important;
+      border-radius: 16px;
+    }
+    .skill-tile .chip,
+    .skill-card .chip {
+      background-color: #ffffff !important;
+      border: 1px solid #e4e4de !important;
+      color: #0a0a0a;
+    }
+
+    @media (max-width: 780px) {
+      #projects,
+      #skills,
+      #education {
+        background-size: 320px 230px, 300px 210px;
+      }
+      #projects {
+        background-position: -90px 30px, calc(100% + 80px) 60%;
+      }
+      #skills {
+        background-position: calc(100% + 90px) -10px, -90px 95%;
+      }
+      #education {
+        background-position: calc(100% + 80px) 100%, 0 0;
+      }
+    }
+
+    /* Section divider + Hero contrast polish */
+    #skills {
+      border-top: 1px solid #e4e4de;
+      margin-top: 12px;
+      padding-top: 56px;
+    }
+    #skills::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 64px;
+      height: 3px;
+      background: #14532d;
+      border-radius: 0 0 9999px 9999px;
+      z-index: 2;
+    }
+
+    /* Soften Hero background wash & lines so main text stays razor sharp */
+    .hero {
+      background-image:
+        radial-gradient(ellipse 58% 52% at 88% 16%, rgba(186, 230, 253, 0.14), transparent 72%),
+        radial-gradient(ellipse 50% 44% at 10% 88%, rgba(224, 242, 254, 0.18), transparent 70%) !important;
+    }
+    .hero-art {
+      opacity: 0.42 !important;
+    }
+    .hero-grid h1,
+    .hero h1 {
+      color: #000000 !important;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .hero-sub,
+    .hero .subtitle,
+    .hero-grid h2,
+    .hero h2 {
+      color: #1f1f1f !important;
+    }
+    .hero-lead,
+    .hero .lead,
+    .hero-grid p,
+    .hero p {
+      color: #3f3f46 !important;
+    }
+
+    /* Fix 1 & 2: Skills divider + Footer button symmetry */
+    #skills {
+      position: relative !important;
+      border-top: 1px solid #d6d3cd !important;
+      padding-top: 56px !important;
+      margin-top: 16px !important;
+      overflow: visible !important;
+    }
+    #skills::before {
+      content: "" !important;
+      display: block !important;
+      position: absolute !important;
+      top: -1px !important;
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+      width: 68px !important;
+      height: 3.5px !important;
+      background: #14532d !important;
+      border-radius: 9999px !important;
+      z-index: 5 !important;
+    }
+
+    /* Footer buttons: full-width Copy Email on top, GitHub + RajuBegari side-by-side below */
+    .closing .closing-actions {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 12px !important;
+      max-width: 420px;
+    }
+    .closing .closing-actions > *:first-child {
+      grid-column: 1 / -1 !important;
+      width: 100% !important;
+      justify-content: center !important;
+    }
+    .closing .closing-actions > *:not(:first-child) {
+      width: 100% !important;
+      justify-content: center !important;
+      text-align: center;
+    }
+    @media (min-width: 641px) {
+      .closing .closing-actions {
+        display: inline-flex !important;
+        flex-wrap: wrap !important;
+        max-width: none !important;
+      }
+      .closing .closing-actions > * {
+        width: auto !important;
+      }
+    }
+
+    /* Locked footer button grid */
+    .closing .closing-actions {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 12px !important;
+      width: 100% !important;
+      max-width: 420px !important;
+      margin: 24px 0 32px !important;
+    }
+    .closing .closing-actions > *:nth-child(1) {
+      grid-column: 1 / -1 !important;
+      width: 100% !important;
+      justify-content: center !important;
+      text-align: center !important;
+    }
+    .closing .closing-actions > *:nth-child(2),
+    .closing .closing-actions > *:nth-child(3) {
+      width: 100% !important;
+      justify-content: center !important;
+      text-align: center !important;
+    }
+    .closing .closing-actions > * {
+      margin: 0 !important;
+      box-sizing: border-box !important;
+      display: inline-flex !important;
+      align-items: center !important;
+    }
+    @media (min-width: 641px) {
+      .closing .closing-actions {
+        display: inline-flex !important;
+        flex-wrap: wrap !important;
+        width: auto !important;
+        max-width: none !important;
+      }
+      .closing .closing-actions > * {
+        width: auto !important;
+      }
+    }
+
+    /* Icon alignment for GitHub button & Let's connect<svg class="connect-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:10px;vertical-align:-4px;display:inline-block;"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg> heading */
+    .closing-actions a,
+    .closing-actions button,
+    .hero a,
+    .hero button {
+      gap: 8px;
+    }
+    .closing h2,
+    .closing .section-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Dark mode toggle & theme */
+    .header-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    #theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      border-radius: 9999px;
+      border: 1px solid #d6d3cd;
+      background: #f3f3ef;
+      color: #182026;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    #theme-toggle:hover {
+      border-color: #14532d;
+      color: #14532d;
+    }
+    #theme-toggle .icon-sun {
+      display: none;
+    }
+    html[data-theme="dark"] #theme-toggle .icon-moon {
+      display: none;
+    }
+    html[data-theme="dark"] #theme-toggle .icon-sun {
+      display: block;
+    }
+
+    @media (max-width: 480px) {
+      .header-controls {
+        gap: 6px;
+      }
+      nav a {
+        padding-left: 9px !important;
+        padding-right: 9px !important;
+        font-size: 12.5px !important;
+      }
+      #theme-toggle {
+        width: 32px;
+        height: 32px;
+      }
+    }
+
+    /* Dark theme variables & surfaces */
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0a0a0c;
+      --bg-alt: #111114;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --subtle: #71717a;
+      --line: #27272a;
+      --accent: #16a34a;
+      --accent-hover: #15803d;
+      --accent-soft: rgba(22, 163, 74, 0.14);
+      --accent-border: rgba(34, 197, 94, 0.35);
+      --pill-bg: #166534;
+      --pill-text: #ffffff;
+    }
+
+    html[data-theme="dark"] body {
+      background-color: #0a0a0c !important;
+      color: #f4f4f5 !important;
+    }
+
+    /* Header & nav pill */
+    html[data-theme="dark"] header {
+      background: rgba(10, 10, 12, 0.92) !important;
+      border-bottom: 1px solid #27272a !important;
+    }
+    html[data-theme="dark"] nav {
+      background: #16161a !important;
+      border-color: #27272a !important;
+    }
+    html[data-theme="dark"] nav a {
+      color: #a1a1aa !important;
+    }
+    html[data-theme="dark"] nav a:hover {
+      color: #f4f4f5 !important;
+      background: #232329 !important;
+    }
+    html[data-theme="dark"] nav a.active {
+      background: #166534 !important;
+      color: #ffffff !important;
+    }
+    html[data-theme="dark"] #theme-toggle {
+      background: #16161a;
+      border-color: #2e2e36;
+      color: #f4f4f5;
+    }
+    html[data-theme="dark"] #theme-toggle:hover {
+      border-color: #22c55e;
+      color: #4ade80;
+    }
+
+    /* BR monogram logo legibility in dark mode */
+    html[data-theme="dark"] .brand-logo text[fill="#182026"] {
+      fill: #f4f4f5 !important;
+    }
+    html[data-theme="dark"] .brand-logo text[fill="#14532d"] {
+      fill: #22c55e !important;
+    }
+    html[data-theme="dark"] .brand-logo polygon[fill="#dc2626"] {
+      fill: #ef4444 !important;
+    }
+
+    /* Hero section */
+    html[data-theme="dark"] .hero {
+      background-color: #0b0b0e !important;
+      background-image:
+        radial-gradient(ellipse 58% 52% at 88% 16%, rgba(56, 189, 248, 0.10), transparent 72%),
+        radial-gradient(ellipse 50% 44% at 10% 88%, rgba(22, 163, 74, 0.08), transparent 70%) !important;
+      border-bottom: 1px solid #27272a !important;
+    }
+    html[data-theme="dark"] .hero-art {
+      opacity: 0.34 !important;
+    }
+    html[data-theme="dark"] .hero-grid h1,
+    html[data-theme="dark"] .hero h1 {
+      color: #ffffff !important;
+    }
+    html[data-theme="dark"] .hero-sub,
+    html[data-theme="dark"] .hero .subtitle,
+    html[data-theme="dark"] .hero-grid h2,
+    html[data-theme="dark"] .hero h2 {
+      color: #e4e4e7 !important;
+    }
+    html[data-theme="dark"] .hero-lead,
+    html[data-theme="dark"] .hero .lead,
+    html[data-theme="dark"] .hero-grid p,
+    html[data-theme="dark"] .hero p {
+      color: #a1a1aa !important;
+    }
+    html[data-theme="dark"] .status-pill {
+      background: #141418 !important;
+      border-color: rgba(34, 197, 94, 0.35) !important;
+      color: #86efac !important;
+    }
+    html[data-theme="dark"] .status-dot {
+      background: #22c55e !important;
+      box-shadow: 0 0 0 3.5px rgba(34, 197, 94, 0.22) !important;
+    }
+
+    /* Buttons */
+    html[data-theme="dark"] .btn-primary {
+      background: #166534 !important;
+      border-color: #166534 !important;
+      color: #ffffff !important;
+    }
+    html[data-theme="dark"] .btn-primary:hover {
+      background: #15803d !important;
+      border-color: #15803d !important;
+    }
+    html[data-theme="dark"] .btn-outline,
+    html[data-theme="dark"] .linkedin-btn {
+      background: #141418 !important;
+      border-color: #32323a !important;
+      color: #f4f4f5 !important;
+    }
+    html[data-theme="dark"] .btn-outline:hover,
+    html[data-theme="dark"] .linkedin-btn:hover {
+      border-color: #22c55e !important;
+      color: #4ade80 !important;
+    }
+
+    /* Main content sections & alternating bands */
+    html[data-theme="dark"] #projects,
+    html[data-theme="dark"] #skills,
+    html[data-theme="dark"] #education,
+    html[data-theme="dark"] .section,
+    html[data-theme="dark"] .project-band,
+    html[data-theme="dark"] .project-row {
+      background-color: #0a0a0c;
+      color: #f4f4f5;
+      border-color: #27272a;
+    }
+    html[data-theme="dark"] .alt,
+    html[data-theme="dark"] .project-band:nth-of-type(even),
+    html[data-theme="dark"] .bg-alt {
+      background-color: #111114 !important;
+    }
+    html[data-theme="dark"] #skills {
+      border-top-color: #27272a !important;
+    }
+    html[data-theme="dark"] #skills::before {
+      background: #22c55e !important;
+    }
+
+    /* Typography accents */
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] .section-title {
+      color: #f4f4f5;
+    }
+    html[data-theme="dark"] p,
+    html[data-theme="dark"] .section-desc,
+    html[data-theme="dark"] .muted {
+      color: #a1a1aa;
+    }
+    html[data-theme="dark"] .eyebrow,
+    html[data-theme="dark"] .skill-idx,
+    html[data-theme="dark"] .flow-strip {
+      color: #4ade80 !important;
+    }
+
+    /* Cards, metrics boxes, skills tiles & chips */
+    html[data-theme="dark"] .metrics-card,
+    html[data-theme="dark"] .project-metrics,
+    html[data-theme="dark"] .edu-card,
+    html[data-theme="dark"] .hero-card {
+      background-color: #141418 !important;
+      border-color: #27272a !important;
+      color: #f4f4f5 !important;
+    }
+    html[data-theme="dark"] .skill-tile,
+    html[data-theme="dark"] .skill-card {
+      background-color: #141418 !important;
+      border-color: #27272a !important;
+      color: #f4f4f5 !important;
+    }
+    html[data-theme="dark"] .chip,
+    html[data-theme="dark"] .skill-tile .chip,
+    html[data-theme="dark"] .skill-card .chip {
+      background-color: #1c1c22 !important;
+      border-color: #2e2e36 !important;
+      color: #e4e4e7 !important;
+    }
+    html[data-theme="dark"] a {
+      color: #f4f4f5;
+    }
+    html[data-theme="dark"] .show-more,
+    html[data-theme="dark"] #show-more-btn,
+    html[data-theme="dark"] button.btn-outline {
+      background: #141418;
+      border-color: #32323a;
+      color: #f4f4f5;
+    }
+
+    /* Keep closing footer pure black with bright white text */
+    html[data-theme="dark"] .closing {
+      background: #000000 !important;
+      color: #ffffff !important;
+      border-top: 1px solid #1f1f23;
+    }
+    html[data-theme="dark"] .closing .section-title {
+      color: #ffffff !important;
+    }
+    html[data-theme="dark"] .closing .section-desc {
+      color: #a3a3a3 !important;
+    }
+    html[data-theme="dark"] .closing .btn-dark-outline,
+    html[data-theme="dark"] .closing .linkedin-btn {
+      background: transparent !important;
+      border-color: #525252 !important;
+      color: #ffffff !important;
+    }
+
+
+    @media (max-width: 480px) {
+      header .container,
+      header .header-inner,
+      header {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+      }
+      .header-controls {
+        gap: 6px !important;
+      }
+      nav a {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+        font-size: 12px !important;
+      }
+      #theme-toggle {
+        width: 30px !important;
+        height: 30px !important;
+      }
+    }
+
+    /* Clean Education cards (outer box only, no inner lines) */
+    html[data-theme="dark"] #education .edu-card,
+    html[data-theme="dark"] #education .edu-item,
+    html[data-theme="dark"] #education .cert-card,
+    html[data-theme="dark"] #education article {
+      background-color: #141418 !important;
+      border: 1px solid #27272a !important;
+      border-radius: 16px !important;
+      padding: 24px !important;
+    }
+
+    /* Keep nested Diploma block cleanly merged inside the B.Tech card with a clear gap */
+    #education .edu-card .edu-card,
+    #education .edu-item .edu-item,
+    #education article article {
+      background: transparent !important;
+      border: none !important;
+      padding: 0 !important;
+      margin-top: 28px !important;
+      box-shadow: none !important;
+    }
+
+    /* Gap right above the DIPLOMA heading */
+    #education .diploma-gap {
+      margin-top: 28px !important;
+    }
+
+    /* Keep inner text elements completely free of borders/boxes */
+    #education h3,
+    #education h4,
+    #education p,
+    #education span,
+    #education strong {
+      border: none !important;
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    html[data-theme="dark"] #education h3,
+    html[data-theme="dark"] #education h4,
+    html[data-theme="dark"] #education strong {
+      color: #f4f4f5 !important;
+    }
+    html[data-theme="dark"] #education p {
+      color: #a1a1aa !important;
+    }
+
+    /* Keep mobile header spacing tidy */
+    @media (max-width: 480px) {
+      header .container,
+      header .header-inner,
+      header {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+      }
+      .header-controls {
+        gap: 6px !important;
+      }
+      nav a {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+        font-size: 12px !important;
+      }
+      #theme-toggle {
+        width: 30px !important;
+        height: 30px !important;
+      }
+    }
+
+    /* Divider above Education + exact card dark fix */
+    #education {
+      position: relative !important;
+      border-top: 1px solid #d6d3cd !important;
+      padding-top: 56px !important;
+      margin-top: 16px !important;
+      overflow: visible !important;
+    }
+    #education::before {
+      content: "" !important;
+      display: block !important;
+      position: absolute !important;
+      top: -1px !important;
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+      width: 68px !important;
+      height: 3.5px !important;
+      background: #14532d !important;
+      border-radius: 9999px !important;
+      z-index: 5 !important;
+    }
+    html[data-theme="dark"] #education {
+      border-top-color: #27272a !important;
+    }
+    html[data-theme="dark"] #education::before {
+      background: #22c55e !important;
+    }
+
+    /* Turn white Education & Certifications cards dark without adding inner borders */
+    html[data-theme="dark"] #education .edu-list > *,
+    html[data-theme="dark"] #education .edu-grid > *,
+    html[data-theme="dark"] #education .cert-grid > *,
+    html[data-theme="dark"] #education .cards > *,
+    html[data-theme="dark"] #education .card,
+    html[data-theme="dark"] #education .edu-card,
+    html[data-theme="dark"] #education .edu-item,
+    html[data-theme="dark"] #education .cert-card,
+    html[data-theme="dark"] #education article {
+      background-color: #141418 !important;
+      border: 1px solid #27272a !important;
+      border-radius: 16px !important;
+      color: #f4f4f5 !important;
+    }
+
+    /* Ensure inner text stays readable and completely borderless */
+    #education .edu-card h3, #education .edu-card h4, #education .edu-card p, #education .edu-card span, #education .edu-card div,
+    #education .edu-item h3, #education .edu-item h4, #education .edu-item p, #education .edu-item span, #education .edu-item div,
+    #education .card h3, #education .card h4, #education .card p, #education .card span,
+    #education article h3, #education article h4, #education article p, #education article span {
+      border: none !important;
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+    html[data-theme="dark"] #education h3,
+    html[data-theme="dark"] #education h4,
+    html[data-theme="dark"] #education strong {
+      color: #f4f4f5 !important;
+    }
+    html[data-theme="dark"] #education p {
+      color: #a1a1aa !important;
+    }
+
+    /* Final polish: connect icon, Edu contrast, Degree/Diploma divider */
+    .closing h1,
+    .closing h2,
+    .closing h3,
+    .closing .section-title {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 12px !important;
+    }
+    .closing .connect-icon {
+      flex-shrink: 0 !important;
+      display: inline-block !important;
+      color: #ffffff !important;
+      opacity: 0.92;
+    }
+
+    /* Higher contrast for Education eyebrows & dates */
+    #education [class*="eyebrow"],
+    #education [class*="label"],
+    #education [class*="tag"],
+    #education [class*="meta"],
+    #education [class*="date"],
+    #education .diploma-gap {
+      color: #3f3f46 !important;
+    }
+    html[data-theme="dark"] #education [class*="eyebrow"],
+    html[data-theme="dark"] #education [class*="label"],
+    html[data-theme="dark"] #education [class*="tag"],
+    html[data-theme="dark"] #education [class*="meta"],
+    html[data-theme="dark"] #education [class*="date"],
+    html[data-theme="dark"] #education .diploma-gap {
+      color: #a1a1aa !important;
+    }
+
+    /* Thin horizontal divider between B.Tech (Degree) and Diploma */
+    #education .diploma-gap {
+      border-top: 1px solid #e4e4de !important;
+      margin-top: 22px !important;
+      padding-top: 20px !important;
+      display: block !important;
+      width: 100% !important;
+    }
+    html[data-theme="dark"] #education .diploma-gap {
+      border-top-color: #27272a !important;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Begari Raju Home">
+        <svg class="brand-logo" viewBox="0 0 68 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BR logo" style="height:36px;width:auto;display:block;">
+          <text x="2" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#182026">B</text>
+          <text x="22" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#14532d">R</text>
+          <polygon points="24,14 27,20 24,26 21,20" fill="#dc2626"/>
+        </svg>
+      </a>
+      <div class="header-controls"><nav aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="5"></line>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
+            <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="5" y2="12"></line>
+            <line x1="19" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
+            <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
+          </svg>
+        </button></div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <svg class="hero-art" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="skyWashA" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.32" />
+            <stop offset="55%" stop-color="#bae6fd" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00" />
+          </linearGradient>
+          <linearGradient id="skyWashB" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.22" />
+            <stop offset="60%" stop-color="#f0f9ff" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00" />
+          </linearGradient>
+          <linearGradient id="redLine" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="#dc2626" stop-opacity="0.16" />
+            <stop offset="50%" stop-color="#ef4444" stop-opacity="0.26" />
+            <stop offset="100%" stop-color="#b91c1c" stop-opacity="0.18" />
+          </linearGradient>
+        </defs>
+
+        <!-- Whisper-light sky-blue atmospheric layers on snow white -->
+        <path d="M -40 165 C 140 80, 290 245, 490 190 C 680 138, 820 42, 1020 105 C 1120 136, 1180 116, 1240 86 L 1240 -20 L -40 -20 Z" fill="url(#skyWashB)" />
+        <path d="M -40 465 C 130 395, 310 520, 535 455 C 745 395, 910 280, 1110 355 C 1170 376, 1210 366, 1240 348 L 1240 650 L -40 650 Z" fill="url(#skyWashA)" />
+
+        <!-- Clean red contour design lines -->
+        <g fill="none" stroke="url(#redLine)" stroke-linecap="round">
+          <path d="M -40 120 C 160 40, 310 195, 520 145 C 730 95, 890 -10, 1240 60" stroke-width="1.25" opacity="0.8" />
+          <path d="M -40 215 C 185 135, 340 285, 560 225 C 760 170, 940 75, 1240 155" stroke-width="1.1" opacity="0.65" />
+          <path d="M -40 315 C 170 255, 360 375, 595 310 C 815 248, 985 180, 1240 255" stroke-width="1.15" opacity="0.6" />
+          <path d="M -40 415 C 155 360, 335 475, 565 410 C 785 348, 955 265, 1240 335" stroke-width="1.25" opacity="0.7" />
+          <path d="M -40 520 C 195 455, 385 570, 620 500 C 845 432, 1020 365, 1240 440" stroke-width="1.1" opacity="0.6" />
+        </g>
+
+        <!-- Subtle red dashed flow line & anchor nodes -->
+        <g fill="none" stroke="#dc2626" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="5 6">
+          <path d="M 195 138 Q 430 295 660 220 T 1015 472" />
+        </g>
+        <g fill="#dc2626" fill-opacity="0.32">
+          <circle cx="195" cy="138" r="3" />
+          <circle cx="660" cy="220" r="2.8" />
+          <circle cx="1015" cy="472" r="3.2" />
+        </g>
+      </svg>
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Entry-Level Roles &middot; Hyderabad, India</span>
+          </div>
+          <h1>Begari Raju</h1>
+          <p class="hero-sub">Data Engineer, Analyst &amp; ML/GenAI Builder</p>
+          <p class="hero-bio">
+            I build PySpark &amp; SQL data warehouses, automated ETL pipelines, anomaly detection systems,
+            predictive ML models, and grounded RAG / Text-to-SQL agents backed by Pytest and GitHub Actions CI.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects &rarr;</a>
+            <div class="hero-secondary">
+              <a href="https://github.com/rajub397" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true" style="flex-shrink:0;display:block;"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+              <a href="https://www.linkedin.com/in/raju-begari-4b12b21b8" target="_blank" rel="noopener noreferrer" class="linkedin-btn" aria-label="RajuBegari on LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                <span>RajuBegari</span>
+              </a>
+              <button type="button" class="btn btn-outline" data-email="" data-copy-email="true">Copy Email</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="projects">
+      <div class="container">
+        <div class="flagship">
+          <div class="flagship-copy">
+            <p class="eyebrow">Data Engineering &middot; Featured 01</p>
+            <h2 class="flagship-title">PySpark Medallion Retail ETL Pipeline</h2>
+            <p class="flagship-lead">Three-tier batch ETL pipeline transforming raw retail transactions into analytics-ready Parquet tables with automated data quality gates and CI.</p>
+            <p class="stack-line mono">PySpark 3.5 &middot; Parquet &middot; Data Quality &middot; Pytest &middot; GitHub Actions</p>
+            <div class="btn-row">
+              <a href="https://github.com/rajub397/pyspark-medallion-etl-pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository</a>
+              <a href="https://github.com/rajub397?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-link">All repositories &rarr;</a>
+            </div>
+            <details>
+              <summary>Architecture &amp; metrics</summary>
+              <ul class="detail-list">
+                <li>Explicit <span class="mono">StructType</span> schema enforcement on Bronze ingestion.</li>
+                <li>Spark Window deduplication and <span class="mono">order_date</span>-partitioned Parquet output.</li>
+                <li>Automated <span class="mono">QualityReport</span> validation gates verified via Pytest in GitHub Actions CI.</li>
+              </ul>
+            </details>
+          </div>
+          <div class="flagship-visual">
+            <div class="metric-grid">
+              <div class="metric-item"><div class="val mono">500k</div><div class="lbl">Rows benchmarked</div></div>
+              <div class="metric-item"><div class="val mono">2.23x</div><div class="lbl">Storage reduction</div></div>
+              <div class="metric-item"><div class="val mono">10,090</div><div class="lbl">Rows / second</div></div>
+              <div class="metric-item"><div class="val mono">3-tier</div><div class="lbl">Medallion layout</div></div>
+            </div>
+            <div class="flow-strip mono">Bronze &rarr; Silver &rarr; Gold (Parquet)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="flagship reverse">
+          <div class="flagship-copy">
+            <p class="eyebrow">Machine Learning &middot; Featured 02</p>
+            <h2 class="flagship-title">Personal Expense &amp; Transaction Anomaly Detector</h2>
+            <p class="flagship-lead">Unsupervised anomaly detection pipeline surfacing irregular spending patterns from behavioral features across personal transaction history.</p>
+            <p class="stack-line mono">Python &middot; Scikit-learn &middot; Isolation Forest &middot; Pandas &middot; Pytest</p>
+            <div class="btn-row">
+              <a href="https://github.com/rajub397/expense-anomaly-detector" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository</a>
+            </div>
+            <details>
+              <summary>Architecture &amp; metrics</summary>
+              <ul class="detail-list">
+                <li>Isolation Forest (<span class="mono">n_estimators=150</span>) trained on engineered behavioral features.</li>
+                <li>Modular <span class="mono">src/</span> package layout with automated Pytest CI checks.</li>
+                <li>Evaluated across 1,236 transactions with 97.30% F1-score.</li>
+              </ul>
+            </details>
+          </div>
+          <div class="flagship-visual">
+            <div class="metric-grid">
+              <div class="metric-item"><div class="val mono">97.30%</div><div class="lbl">F1-score</div></div>
+              <div class="metric-item"><div class="val mono">1,236</div><div class="lbl">Transactions scored</div></div>
+              <div class="metric-item"><div class="val mono">150</div><div class="lbl">Estimators</div></div>
+              <div class="metric-item"><div class="val mono">CI</div><div class="lbl">Pytest automated</div></div>
+            </div>
+            <div class="flow-strip mono">Ingest &rarr; Features &rarr; Isolation Forest &rarr; Alerts</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="extra-batch" data-batch="2" hidden>
+      <section class="band band-alt">
+        <div class="container">
+          <div class="flagship">
+            <div class="flagship-copy">
+              <p class="eyebrow">Data Warehousing &middot; Featured 03</p>
+              <h2 class="flagship-title">Enterprise DW Star Schema (SCD Type 2)</h2>
+              <p class="flagship-lead">Dimensional MySQL data warehouse built with Star Schema modeling and Slowly Changing Dimensions Type 2 for historical tracking and analytical SQL transformations.</p>
+              <p class="stack-line mono">MySQL &middot; SQL &middot; Star Schema &middot; SCD Type 2 &middot; ETL</p>
+              <div class="btn-row">
+                <a href="https://github.com/rajub397/enterprise-dw-star-schema-scd2" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository</a>
+              </div>
+              <details>
+                <summary>Architecture &amp; metrics</summary>
+                <ul class="detail-list">
+                  <li>Star Schema separating core fact tables from conformed dimension tables.</li>
+                  <li>SCD Type 2 tracking with effective dates and active flags for history preservation.</li>
+                  <li>Analytical SQL transformations validated in MySQL.</li>
+                </ul>
+              </details>
+            </div>
+            <div class="flagship-visual">
+              <div class="metric-grid">
+                <div class="metric-item"><div class="val mono">SCD 2</div><div class="lbl">Historical tracking</div></div>
+                <div class="metric-item"><div class="val mono">Star</div><div class="lbl">Dimensional model</div></div>
+                <div class="metric-item"><div class="val mono">MySQL</div><div class="lbl">Warehouse engine</div></div>
+                <div class="metric-item"><div class="val mono">SQL</div><div class="lbl">Analytical ETL</div></div>
+              </div>
+              <div class="flow-strip mono">Staging &rarr; Dimensions &rarr; Fact Table &rarr; Analytics</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="container">
+          <div class="flagship reverse">
+            <div class="flagship-copy">
+              <p class="eyebrow">Predictive ML &middot; Featured 04</p>
+              <h2 class="flagship-title">IPL Cricket Score Forecasting Engine</h2>
+              <p class="flagship-lead">Leakage-free first-innings score prediction pipeline using match-grouped splits across ball-by-ball IPL records, ColumnTransformer preprocessing, and Random Forest regression.</p>
+              <p class="stack-line mono">Python &middot; Random Forest &middot; Scikit-learn &middot; Pandas &middot; NumPy</p>
+              <div class="btn-row">
+                <a href="https://github.com/rajub397/cricket-score-forecasting-engine" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository</a>
+              </div>
+              <details>
+                <summary>Architecture &amp; metrics</summary>
+                <ul class="detail-list">
+                  <li>Match-grouped <span class="mono">GroupShuffleSplit</span> prevents train/test leakage across overs.</li>
+                  <li><span class="mono">ColumnTransformer</span> pipeline handling numeric and categorical features.</li>
+                  <li>Random Forest regressor evaluated across 300 matches (6,000 ball-by-ball rows).</li>
+                </ul>
+              </details>
+            </div>
+            <div class="flagship-visual">
+              <div class="metric-grid">
+                <div class="metric-item"><div class="val mono">6,000</div><div class="lbl">Ball-by-ball rows</div></div>
+                <div class="metric-item"><div class="val mono">300</div><div class="lbl">Matches modeled</div></div>
+                <div class="metric-item"><div class="val mono">15.05</div><div class="lbl">MAE (runs)</div></div>
+                <div class="metric-item"><div class="val mono">Group</div><div class="lbl">Leakage-free split</div></div>
+              </div>
+              <div class="flow-strip mono">Match Logs &rarr; Group Split &rarr; Pipeline &rarr; Forecast</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="extra-batch" data-batch="3" hidden>
+      <section class="band band-alt">
+        <div class="container">
+          <div class="flagship">
+            <div class="flagship-copy">
+              <p class="eyebrow">AI &amp; Analytics &middot; Featured 05</p>
+              <h2 class="flagship-title">Guarded Text-to-SQL Warehouse Agent</h2>
+              <p class="flagship-lead">Natural-language-to-SQL retail Star Schema analytical agent protected by AST and regex read-only SQL guardrails using SQLGlot and automated GitHub Actions CI.</p>
+              <p class="stack-line mono">Python &middot; SQLGlot &middot; Star Schema &middot; Pytest &middot; GitHub Actions</p>
+              <div class="btn-row">
+                <a href="https://github.com/rajub397/text-to-sql-warehouse-agent" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository</a>
+              </div>
+              <details>
+                <summary>Architecture &amp; metrics</summary>
+                <ul class="detail-list">
+                  <li>AST parsing with <span class="mono">SQLGlot</span> plus regex checks block destructive queries.</li>
+                  <li>Read-only analytical querying over a retail Star Schema warehouse.</li>
+                  <li>Automated test suite executed via Pytest in GitHub Actions CI.</li>
+                </ul>
+              </details>
+            </div>
+            <div class="flagship-visual">
+              <div class="metric-grid">
+                <div class="metric-item"><div class="val mono">AST</div><div class="lbl">SQLGlot validation</div></div>
+                <div class="metric-item"><div class="val mono">Safe</div><div class="lbl">Read-only guard</div></div>
+                <div class="metric-item"><div class="val mono">Star</div><div class="lbl">Schema target</div></div>
+                <div class="metric-item"><div class="val mono">CI</div><div class="lbl">Pytest automated</div></div>
+              </div>
+              <div class="flow-strip mono">Question &rarr; SQL Gen &rarr; AST Guard &rarr; Result</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="container">
+          <div class="flagship reverse">
+            <div class="flagship-copy">
+              <p class="eyebrow">Generative AI &middot; Featured 06</p>
+              <h2 class="flagship-title">Hybrid-RAG Documentation Assistant</h2>
+              <p class="flagship-lead">Deterministic document QA engine combining Okapi BM25 lexical scoring and n-gram TF-IDF cosine similarity via Reciprocal Rank Fusion, with citation grounding and abstention.</p>
+              <p class="stack-line mono">Python &middot; Okapi BM25 &middot; TF-IDF &middot; RRF &middot; Pytest</p>
+              <div class="btn-row">
+                <a href="https://github.com/rajub397/hybrid-rag-doc-assistant" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository</a>
+              </div>
+              <details>
+                <summary>Architecture &amp; metrics</summary>
+                <ul class="detail-list">
+                  <li>Dual retrieval pairing Okapi BM25 lexical matching with n-gram TF-IDF cosine similarity.</li>
+                  <li>Reciprocal Rank Fusion (RRF) merges ranked passages deterministically.</li>
+                  <li>Grounded citations with out-of-domain abstention when confidence is low.</li>
+                </ul>
+              </details>
+            </div>
+            <div class="flagship-visual">
+              <div class="metric-grid">
+                <div class="metric-item"><div class="val mono">BM25</div><div class="lbl">Lexical scoring</div></div>
+                <div class="metric-item"><div class="val mono">TF-IDF</div><div class="lbl">N-gram cosine</div></div>
+                <div class="metric-item"><div class="val mono">RRF</div><div class="lbl">Rank fusion</div></div>
+                <div class="metric-item"><div class="val mono">Cited</div><div class="lbl">Grounded QA</div></div>
+              </div>
+              <div class="flow-strip mono">Query &rarr; BM25 + TF-IDF &rarr; RRF &rarr; Cited Answer</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="expand-wrap">
+      <button type="button" class="expand-btn" id="toggle-projects-btn" aria-expanded="false">
+        <span id="toggle-projects-label">Show more projects</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <section class="band" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">Core languages, data platforms, modeling libraries, and delivery tools.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-tile">
+            <div class="skill-head">
+              <span class="skill-title">Data Engineering</span>
+              <span class="skill-idx mono">01</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">PySpark 3.5</span>
+              <span class="chip">Parquet</span>
+              <span class="chip">ETL / ELT Pipelines</span>
+              <span class="chip">Medallion Architecture</span>
+              <span class="chip">Star Schema</span>
+              <span class="chip">SCD Type 1 / 2</span>
+              <span class="chip">Window Functions &amp; CTEs</span>
+            </div>
+          </div>
+
+          <div class="skill-tile">
+            <div class="skill-head">
+              <span class="skill-title">Machine Learning</span>
+              <span class="skill-idx mono">02</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Scikit-learn</span>
+              <span class="chip">XGBoost</span>
+              <span class="chip">Isolation Forest</span>
+              <span class="chip">DBSCAN</span>
+              <span class="chip">Feature Engineering</span>
+              <span class="chip">Regression</span>
+              <span class="chip">Anomaly Detection</span>
+            </div>
+          </div>
+
+          <div class="skill-tile">
+            <div class="skill-head">
+              <span class="skill-title">Generative AI &amp; Agents</span>
+              <span class="skill-idx mono">03</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Hybrid RAG</span>
+              <span class="chip">Okapi BM25</span>
+              <span class="chip">TF-IDF &amp; RRF</span>
+              <span class="chip">Text-to-SQL Agents</span>
+              <span class="chip">SQLGlot Guardrails</span>
+              <span class="chip">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-tile">
+            <div class="skill-head">
+              <span class="skill-title">Languages &amp; Core CS</span>
+              <span class="skill-idx mono">04</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Python</span>
+              <span class="chip">SQL (MySQL / PostgreSQL)</span>
+              <span class="chip">Java</span>
+              <span class="chip">C</span>
+              <span class="chip">Data Structures &amp; Algorithms</span>
+            </div>
+          </div>
+
+          <div class="skill-tile wide">
+            <div class="skill-head">
+              <span class="skill-title">Tools, Cloud &amp; Visualization</span>
+              <span class="skill-idx mono">05</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub Actions CI</span>
+              <span class="chip">Pytest</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">Docker</span>
+              <span class="chip">AWS</span>
+              <span class="chip">Azure</span>
+              <span class="chip">Pandas</span>
+              <span class="chip">NumPy</span>
+              <span class="chip">Tableau</span>
+              <span class="chip">Power BI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-tile">
+            <div>
+              <p class="eyebrow" style="margin-bottom:8px;">Degree</p>
+              <div class="edu-role">Bachelor of Technology (B.Tech)</div>
+              <div class="edu-org" style="margin-top:4px;">Institute of Aeronautical Engineering, Hyderabad</div>
+            </div>
+            <div class="edu-meta mono">May 2025</div>
+        <div>
+              <p class="eyebrow diploma-gap" style="margin-bottom:8px;">DIPLOMA</p>
+              <div class="edu-role">Diploma</div>
+              <div class="edu-org" style="margin-top:4px;">Government Polytechnic, Nizamabad</div>
+            </div>
+            <div class="edu-meta mono">2017–2020</div>
+          </div>
+          <div class="edu-tile">
+            <div>
+              <p class="eyebrow" style="margin-bottom:8px;">Certification</p>
+              <div class="edu-role">Complete Python Bootcamp From Zero to Hero</div>
+              <div class="edu-org" style="margin-top:4px;">Udemy</div>
+            </div>
+            <div class="edu-meta mono">2024</div>
+          </div>
+          <div class="edu-tile">
+            <div>
+              <p class="eyebrow" style="margin-bottom:8px;">Program</p>
+              <div class="edu-role">Internship Program in Amazon Web Services</div>
+              <div class="edu-org" style="margin-top:4px;">NSIC Technical Services Centre, Hyderabad</div>
+            </div>
+            <div class="edu-meta mono">July 2023</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="contact">
+      <div class="container">
+        <h2 class="section-title">Let&rsquo;s connect</h2>
+        <p class="section-desc">Actively seeking entry-level roles in Data Engineering, Data Analytics, Machine Learning, and Generative AI — have an opportunity or just want to chat? Feel free to reach out.</p>
+      <div class="closing-actions">
+        <button type="button" class="btn btn-light" data-email="" data-copy-email="true">Copy Email</button>
+        <a href="https://github.com/rajub397" target="_blank" rel="noopener noreferrer" class="btn btn-dark-outline"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true" style="flex-shrink:0;display:block;"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+        <a href="https://www.linkedin.com/in/raju-begari-4b12b21b8" target="_blank" rel="noopener noreferrer" class="linkedin-btn" aria-label="RajuBegari on LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <span>RajuBegari</span>
+          </a>
+      </div>
+      <div class="footer-line"><span>&copy; 2026 Begari Raju</span><span class="mono">rajub397.github.io</span></div>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll("[data-email]").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const email = btn.getAttribute("data-email"), orig = btn.textContent;
+        try { await navigator.clipboard.writeText(email); btn.textContent = "Copied!"; } catch { btn.textContent = email; }
+        setTimeout(() => btn.textContent = orig, 2000);
+      });
+    });
+    const navLinks = Array.from(document.querySelectorAll("header nav a"));
+    const obs = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove("active"));
+        const act = navLinks.find(a => a.getAttribute("href") === "#" + e.target.id);
+        if (act) act.classList.add("active");
+      }
+    }), { rootMargin: "-35% 0px -55% 0px" });
+    navLinks.map(l => document.querySelector(l.getAttribute("href"))).filter(Boolean).forEach(s => obs.observe(s));
+
+    const batches = Array.from(document.querySelectorAll(".extra-batch"));
+    const expandBtn = document.getElementById("toggle-projects-btn");
+    const expandLabel = document.getElementById("toggle-projects-label");
+    let shown = 0;
+    if (expandBtn) {
+      expandBtn.addEventListener("click", () => {
+        if (shown < batches.length) {
+          batches[shown].hidden = false;
+          batches[shown].scrollIntoView({ behavior: "smooth", block: "start" });
+          shown += 1;
+          if (shown === batches.length) {
+            expandLabel.textContent = "Show fewer projects";
+            expandBtn.classList.add("is-open");
+            expandBtn.setAttribute("aria-expanded", "true");
+          } else {
+            expandLabel.textContent = "Show more projects";
+          }
+        } else {
+          batches.forEach(b => { b.hidden = true; });
+          shown = 0;
+          expandLabel.textContent = "Show more projects";
+          expandBtn.classList.remove("is-open");
+          expandBtn.setAttribute("aria-expanded", "false");
+          document.getElementById("projects").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    }
+  </script>
+
+<script>
+  (function () {
+    var p = "t92YuwWah12ZARDM4ETayF2ZlJWdqFmc";
+    function getAddr() {
+      return atob(p.split("").reverse().join(""));
+    }
+    document.querySelectorAll('[data-copy-email="true"]').forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        e.preventDefault();
+        var addr = getAddr();
+        var orig = el.textContent;
+        function done() {
+          el.textContent = "Email Copied!";
+          setTimeout(function () { el.textContent = orig; }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr).then(done).catch(function () {
+            window.prompt("Copy email:", addr);
+          });
+        } else {
+          window.prompt("Copy email:", addr);
+        }
+      });
+    });
+  })();
+</script>
+<script>
+  /* theme-toggle-init */
+  (function () {
+    var root = document.documentElement;
+    var saved = localStorage.getItem("theme");
+    if (saved === "dark") {
+      root.setAttribute("data-theme", "dark");
+    } else if (saved === "light") {
+      root.removeAttribute("data-theme");
+    }
+
+    function updateLabel(btn) {
+      var isDark = root.getAttribute("data-theme") === "dark";
+      btn.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      btn.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      updateLabel(btn);
+      btn.addEventListener("click", function () {
+        var isDark = root.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        updateLabel(btn);
+      });
+    });
+  })();
+</script>
+</body>
+</html>
